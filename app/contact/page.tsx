@@ -76,8 +76,8 @@ export default function ContactPage() {
           <div className="space-y-4">
             {[
               { icon: Mail, label: 'Email', value: 'info@vehiclehealthanalysis.com' },
-              { icon: Phone, label: 'Phone', value: '+44 20 1234 5678' },
-              { icon: MapPin, label: 'Office', value: ' NA, 286 Nakhlath, Haji Malak Goth Gadap Town, Karachi' },
+              { icon: Phone, label: 'WhatsApp', value: '+447555979712' },
+              { icon: MapPin, label: 'Office', value: 'SIU OFFICES, 4-6 GREATOREX STREET LONDON UNITED KINGDOM E1 5NF' },
               { icon: Clock, label: 'Hours', value: 'Mon-Fri 9:00 - 18:00 GMT' },
             ].map((item, i) => (
               <motion.div key={item.label} initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.1 }} className="p-5 rounded-xl bg-white border border-gray-100 shadow-sm flex items-start gap-4">
